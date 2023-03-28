@@ -4,7 +4,6 @@
 
 
 Bekijk mijn wiki: 
-
 * [Analyseren](https://github.com/Marwaxhello/server-side-rendering-server-side-website/wiki/Analyseren)
 * [Ontwerpen](https://github.com/Marwaxhello/server-side-rendering-server-side-website/wiki/Ontwerpen)
 * [Bouwen](https://github.com/Marwaxhello/server-side-rendering-server-side-website/wiki/Bouwen)
