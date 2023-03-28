@@ -23,4 +23,10 @@ In semester 1 heb ik samen met mijn team een briefing gechreven (sprint 2: the c
 
 ### MIRO BOARD
 
-`Bekijk hier de miro board: https://miro.com/app/board/uXjVPiPejQ8=/`
+* Bekijk hier de miro board: https://miro.com/app/board/uXjVPiPejQ8=/
+
+<img width="700" alt="Screenshot 2023-03-28 at 16 16 32" src="https://user-images.githubusercontent.com/112861555/228267529-1910fb9b-764b-4093-bd73-e947a32b2ed1.png">
+
+
+
+
