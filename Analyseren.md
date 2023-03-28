@@ -17,3 +17,10 @@
 
 ### DEBRIEFING
 
+In semester 1 heb ik samen met mijn team een briefing gechreven (sprint 2: the client case).
+
+[Debriefing Vini Mini.pdf](https://github.com/Marwaxhello/server-side-rendering-server-side-website/files/11090444/Debriefing.Vini.Mini.pdf)
+
+### MIRO BOARD
+
+`Bekijk hier de miro board: https://miro.com/app/board/uXjVPiPejQ8=/`
