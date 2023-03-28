@@ -2,6 +2,7 @@
 
 
 Ik had de user story #23 gekozen `(Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit #23)` en ik begon eerst met schetsen en figmas maken om mijn ideeën te kunnen tonen.
+### SCHETSEN
 
 ### FIGMA
 
@@ -20,4 +21,7 @@ Als je op `Bekijk Alle Producten` klikt zie je de volgende
 Als je op `Vraag Vini Mini` klikt zie je de volgende
 
 <img width="955" alt="Screenshot 2023-03-28 at 16 28 22" src="https://user-images.githubusercontent.com/112861555/228271144-420b7354-d9cb-4117-99e3-b6be62a18a01.png">
+
+### BREAKDOWNSCHETS
+
 
