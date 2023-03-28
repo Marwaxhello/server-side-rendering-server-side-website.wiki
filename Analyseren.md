@@ -1,3 +1,19 @@
 <img width="266" alt="Screenshot 2022-12-18 at 21 50 07" src="https://user-images.githubusercontent.com/112861555/228260530-d564f6f9-4fdf-476e-bf95-f88f5bdaf871.png">
 
 
+### USER STORY 23
+> Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit #23
+
+### INVENTARISATIE
+
+* Server-side website maken voor de opdrachtgever met een REST API.
+* De website ontwikkelen (bouwen) met Node/Express/Ejs (Json) (ontwikkelomgeving installeren).
+* De website ontwerpen (inspiratie opdoen, Rest Api bekijken, schetsen, figma en breakdown-schets).
+* User story uitkiezen (#23,20,12).
+* Website online publiceren op Cyclic of een andere hosting platform.
+* Code/Design-review (website laten testen).
+* Wiki en read me schrijven.
+* Vini Mini is een start up en is opgericht door twee moeders, Vini Mini verkoopt producten om vroegtijdig allergenen te voorkomen. Vini Mini * wil in de toekomst hun assortiment verbreiden met meer allergenen en ze willen doorgroeien in heel Europa.
+
+### DEBRIEFING
+
