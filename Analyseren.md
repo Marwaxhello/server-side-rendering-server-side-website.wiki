@@ -4,6 +4,7 @@
 ### USER STORY 23
 > Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit #23
 
+
 ### INVENTARISATIE
 
 * Server-side website maken voor de opdrachtgever met een REST API.
